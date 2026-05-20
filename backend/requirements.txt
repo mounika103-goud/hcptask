@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+langchain
+langchain-core
+langchain-groq
+langgraph
+python-dotenv
